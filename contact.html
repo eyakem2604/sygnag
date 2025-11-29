@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Beit Shalom Synagogue</title>
+<meta name="description" content="Contact Beit Shalom for enquiries, lifecycle events, and joining the community.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="brand">
+      <a href="index.html"><img src="assets/images/logo.png" alt="Beit Shalom logo"></a>
+      <div class="site-title">Beit Shalom Synagogue</div>
+    </div>
+    <div class="menu" role="menubar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="events.html">Events</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" role="menu" style="display:none">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="events.html">Events</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main>
+  <section class="section reveal" data-reveal="fadeUp">
+    <h2>Contact Us</h2>
+    <p class="muted">Send a message and we'll be in touch (demo contact form, front-end validation only).</p>
+  </section>
+
+  <section class="section">
+    <div class="card" style="max-width:760px;margin:0 auto">
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.org" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+          <button class="btn" type="submit">Send Message</button>
+          <div class="feedback" aria-live="polite"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="inner">
+    <div class="muted">© 2025 Beit Shalom • 123 Community Rd • All rights reserved</div>
+    <div>
+      <a href="contact.html" class="tag">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
